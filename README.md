@@ -26,3 +26,6 @@
 #
 # 2026년 12월 14일
 #
+### Credits & Acknowledgments
+# **Implementation & Verification:** Assisted by Gemini (code refinement, edge-case checks, and operational testing support).
+###
